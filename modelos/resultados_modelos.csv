@@ -1,0 +1,4 @@
+,accuracy,precision,recall,f1,roc_auc,F1 validación cruzada,ROC-AUC validación cruzada,entrenamiento (s),predicción individual (ms),RAM pico (MB),RAM incremento (MB),entrenamiento (s) [100.000 filas],RAM incremento (MB) [100.000 filas]
+Regresión logística,0.6497,0.354,0.5714,0.4372,0.6982,0.4635,0.7138,0.0423,11.4256,274.006,0.1516,0.3667,21.4508
+Árbol de decisión,0.6293,0.3577,0.7,0.4734,0.657,0.443,0.6689,0.0365,11.0638,274.1862,0.0655,0.4641,25.9686
+Random Forest,0.6616,0.3641,0.5643,0.4426,0.695,0.4621,0.7026,0.4101,26.3172,274.3132,0.0,9.0661,34.05
