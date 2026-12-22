@@ -25,7 +25,7 @@ El caso de estudio es una peluquería / centro de estética ficticio.
 | `modelos/` | Modelo entrenado y tablas de resultados | 6 |
 | `graficos/` | Gráficos del análisis y de la evaluación | 4 y 6 |
 | `informes/Informe_Final.docx` | Informe final |
-| `app.py` | Aplicación web (Streamlit) | 7 |
+| `app.py` | https://predictor-ausentismo-turnos-9yubslfbru2mseki3kppu8.streamlit.app/ | 7 |
 
 ## Cómo ejecutarlo
 
