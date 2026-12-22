@@ -7,7 +7,7 @@ El caso de estudio es una peluquería / centro de estética ficticio.
 > **Los datos son simulados.** Los resultados demuestran la metodología, no el desempeño en un negocio real.
 
 ## Enlace a la aplicación
-`<pegar acá el enlace de Streamlit Cloud>`
+https://predictor-ausentismo-turnos-9yubslfbru2mseki3kppu8.streamlit.app
 
 ## Estructura
 
